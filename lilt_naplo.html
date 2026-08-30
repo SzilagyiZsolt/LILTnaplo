@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<title>LILT Napló</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+  :root{
+    --paper: #EAE6D9;
+    --paper-line: #CFC9B4;
+    --ink: #1E2B24;
+    --ink-soft: #55604F;
+    --green: #2F5233;
+    --green-soft: #E3E8DC;
+    --rust: #A1402B;
+    --rust-soft: #F1DFD6;
+    --gold: #9C7A2E;
+    --card-bg: #F3F0E6;
+    --shadow: rgba(30, 43, 36, 0.12);
+  }
+
+  *{ box-sizing: border-box; }
+
+  body{
+    margin:0;
+    background:
+      repeating-linear-gradient(
+        180deg,
+        transparent,
+        transparent 27px,
+        var(--paper-line) 28px
+      ),
+      var(--paper);
+    color: var(--ink);
+    font-family: Georgia, 'Times New Roman', serif;
+    padding: 32px 20px 60px;
+    min-height: 100vh;
+  }
+
+  .wrap{
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  /* ---------- header ---------- */
+  header{
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 16px;
+    border-bottom: 3px double var(--ink);
+    padding-bottom: 14px;
+    margin-bottom: 26px;
+  }
+
+  h1{
+    font-size: 30px;
+    margin: 0;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+  }
+
+  h1 .sub{
+    display:block;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-top: 4px;
+    font-weight: normal;
+  }
+
+  .rate-box{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 13px;
+    text-align: right;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+
+  .rate-box .rate-value{
+    font-size: 17px;
+    color: var(--ink);
+    font-weight: bold;
+  }
+
+  .rate-box button{
+    font-family: inherit;
+    font-size: 11px;
+    background: none;
+    border: 1px solid var(--ink-soft);
+    color: var(--ink-soft);
+    padding: 3px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-left: 6px;
+  }
+  .rate-box button:hover{ background: var(--ink); color: var(--paper); }
+  .rate-box button:disabled{ opacity: 0.5; cursor: default; }
+
+  .rate-manual{
+    display:none;
+    margin-top: 6px;
+    gap: 4px;
+    justify-content: flex-end;
+  }
+  .rate-manual.show{ display:flex; align-items:center; }
+  .rate-manual input{
+    width: 70px;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    padding: 2px 4px;
+    border: 1px solid var(--ink-soft);
+    border-radius: 3px;
+    background: var(--card-bg);
+  }
+
+  /* ---------- sync box ---------- */
+  .sync-box{
+    background: var(--card-bg);
+    border: 1px solid var(--paper-line);
+    border-radius: 4px;
+    padding: 10px 14px;
+    margin-bottom: 22px;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    color: var(--ink-soft);
+    display:flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .sync-status.ok{ color: var(--green); }
+  .sync-status.error{ color: var(--rust); }
+  .sync-controls{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .ghost-btn.small{
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    background: none;
+    border: 1px solid var(--ink-soft);
+    color: var(--ink-soft);
+    padding: 4px 9px;
+    border-radius: 3px;
+    cursor: pointer;
+  }
+  .ghost-btn.small:hover{ border-color: var(--ink); color: var(--ink); }
+  .sync-join{
+    display:none;
+    gap: 8px;
+    align-items:center;
+    width:100%;
+  }
+  .sync-join.show{ display:flex; }
+  .sync-join input{
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    padding: 5px 8px;
+    border: 1px solid var(--ink-soft);
+    border-radius: 3px;
+    flex: 1;
+    min-width: 140px;
+  }
+
+  /* ---------- stat cards ---------- */
+  .stats{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 34px;
+  }
+
+  .stat{
+    background: var(--card-bg);
+    border: 1px solid var(--paper-line);
+    border-radius: 4px;
+    padding: 14px 16px;
+    box-shadow: 0 2px 6px var(--shadow);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .stat::before{
+    content: "";
+    position:absolute;
+    left:0; top:0; bottom:0;
+    width: 4px;
+  }
+  .stat.received::before{ background: var(--green); }
+  .stat.pending::before{ background: var(--rust); }
+  .stat.total::before{ background: var(--gold); }
+
+  .stat .label{
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--ink-soft);
+    margin-bottom: 8px;
+  }
+
+  .stat .usd{
+    font-family: 'Courier New', monospace;
+    font-size: 22px;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+  }
+  .stat .huf{
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    color: var(--ink-soft);
+    margin-top: 2px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---------- section titles ---------- */
+  .section-title{
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--ink-soft);
+    border-bottom: 1px solid var(--paper-line);
+    padding-bottom: 6px;
+    margin: 30px 0 14px;
+  }
+  .section-title:first-of-type{ margin-top: 0; }
+
+  /* ---------- table ---------- */
+  .ledger-table{
+    width:100%;
+    border-collapse: collapse;
+    margin-bottom: 6px;
+  }
+  .ledger-table thead th{
+    text-align: left;
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--ink-soft);
+    border-bottom: 2px solid var(--ink);
+    padding: 6px 8px;
+    font-weight: normal;
+  }
+  .ledger-table td{
+    padding: 10px 8px;
+    border-bottom: 1px solid var(--paper-line);
+    vertical-align: middle;
+    font-size: 15px;
+  }
+  .ledger-table td.num{
+    font-family: 'Courier New', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+  .ledger-table tr:hover td{ background: rgba(255,255,255,0.35); }
+
+  .stamp{
+    display:inline-block;
+    font-family: 'Courier New', monospace;
+    font-size: 10.5px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 3px 9px;
+    border-radius: 3px;
+    border: 2px solid;
+    transform: rotate(-3deg);
+    cursor: pointer;
+    user-select: none;
+    background: transparent;
+  }
+  .stamp.received{
+    color: var(--green);
+    border-color: var(--green);
+  }
+  .stamp.pending{
+    color: var(--rust);
+    border-color: var(--rust);
+    transform: rotate(2deg);
+  }
+  .stamp:hover{ opacity: 0.75; }
+  .stamp.loading{ opacity: 0.5; cursor: wait; }
+
+  .actions{ white-space: nowrap; }
+  .icon-btn{
+    background:none;
+    border:none;
+    color: var(--ink-soft);
+    cursor:pointer;
+    font-size: 15px;
+    padding: 2px 6px;
+  }
+  .icon-btn:hover{ color: var(--ink); }
+  .del-btn:hover{ color: var(--rust); }
+  .save-btn:hover{ color: var(--green); }
+
+  .empty-row td{
+    text-align:center;
+    color: var(--ink-soft);
+    font-style: italic;
+    padding: 26px 8px;
+  }
+
+  .edit-input{
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    width: 100%;
+    padding: 4px 5px;
+    border: 1px solid var(--ink-soft);
+    border-radius: 3px;
+    background: #fff;
+  }
+
+  /* ---------- monthly breakdown ---------- */
+  .monthly{ display:flex; flex-direction:column; gap: 10px; margin-bottom: 10px; }
+  .month-row{
+    display:grid;
+    grid-template-columns: 90px 1fr 220px;
+    align-items:center;
+    gap: 12px;
+  }
+  .month-label{
+    font-family: 'Courier New', monospace;
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .month-bar{
+    height: 14px;
+    background: var(--paper-line);
+    border-radius: 2px;
+    overflow:hidden;
+    display:flex;
+  }
+  .bar-received{ background: var(--green); height:100%; }
+  .bar-pending{ background: var(--rust); height:100%; }
+  .month-figures{
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    color: var(--ink-soft);
+    text-align:right;
+  }
+  .month-figures b{ color: var(--ink); }
+
+  /* ---------- add form ---------- */
+  .add-form{
+    background: var(--card-bg);
+    border: 1px dashed var(--ink-soft);
+    border-radius: 4px;
+    padding: 16px 18px;
+    display:flex;
+    gap: 14px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+  }
+
+  .field{
+    display:flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .field label{
+    font-family: 'Courier New', monospace;
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--ink-soft);
+  }
+  .field input{
+    font-family: Georgia, serif;
+    font-size: 15px;
+    padding: 7px 9px;
+    border: 1px solid var(--ink-soft);
+    border-radius: 3px;
+    background: #fff;
+    color: var(--ink);
+  }
+  .field input:focus{ outline: 2px solid var(--gold); outline-offset: 1px; }
+
+  .add-form .preview{
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    color: var(--ink-soft);
+    min-width: 130px;
+  }
+
+  .add-btn{
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: var(--ink);
+    color: var(--paper);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 3px;
+    cursor: pointer;
+  }
+  .add-btn:hover{ background: var(--green); }
+  .add-btn:disabled{ opacity: 0.5; cursor: default; }
+
+  /* ---------- data toolbar ---------- */
+  .data-toolbar{
+    display:flex;
+    gap: 10px;
+    margin-top: 26px;
+  }
+  .ghost-btn{
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    background: none;
+    border: 1px solid var(--ink-soft);
+    color: var(--ink-soft);
+    padding: 8px 14px;
+    border-radius: 3px;
+    cursor: pointer;
+  }
+  .ghost-btn:hover{ border-color: var(--ink); color: var(--ink); }
+
+  footer{
+    margin-top: 22px;
+    text-align:center;
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    color: var(--ink-soft);
+  }
+
+  @media (max-width: 600px){
+    .stats{ grid-template-columns: 1fr; }
+    .ledger-table thead th:nth-child(3),
+    .ledger-table td:nth-child(3){ display:none; }
+    header{ flex-direction: column; align-items: flex-start; }
+    .rate-box{ text-align: left; }
+    .month-row{ grid-template-columns: 70px 1fr; }
+    .month-figures{ grid-column: 1 / -1; text-align:left; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>LILT Napló<span class="sub">Szabadúszó fordítói bevételek</span></h1>
+    <div class="rate-box">
+      <div>1 USD = <span class="rate-value" id="rateValue">–</span> HUF <button id="refreshBtn" title="Árfolyam frissítése">↻</button></div>
+      <div id="rateMeta">árfolyam betöltése…</div>
+      <div class="rate-manual" id="manualRateBox">
+        <label style="font-size:11px;">kézi:</label>
+        <input type="number" id="manualRateInput" step="0.01" placeholder="pl. 355.2">
+      </div>
+    </div>
+  </header>
+
+  <div class="sync-box" id="syncBox">
+    <div class="sync-status" id="syncStatus">☁️ szinkron ellenőrzése…</div>
+    <div class="sync-controls">
+      <span>szinkron kód: <b id="syncCodeDisplay">–</b></span>
+      <button class="ghost-btn small" id="copyCodeBtn">Kód másolása</button>
+      <button class="ghost-btn small" id="joinCodeBtn">Csatlakozás máshonnan</button>
+    </div>
+    <div class="sync-join" id="syncJoinBox">
+      <input type="text" id="joinCodeInput" placeholder="illeszd be a másik eszköz kódját">
+      <button class="ghost-btn small" id="confirmJoinBtn">Csatlakozás</button>
+      <button class="ghost-btn small" id="cancelJoinBtn">Mégse</button>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat received">
+      <div class="label">Megkapva</div>
+      <div class="usd" id="statReceivedUsd">$ 0.00</div>
+      <div class="huf" id="statReceivedHuf">0 Ft</div>
+    </div>
+    <div class="stat pending">
+      <div class="label">Függőben</div>
+      <div class="usd" id="statPendingUsd">$ 0.00</div>
+      <div class="huf" id="statPendingHuf">0 Ft</div>
+    </div>
+    <div class="stat total">
+      <div class="label">Mindösszesen</div>
+      <div class="usd" id="statTotalUsd">$ 0.00</div>
+      <div class="huf" id="statTotalHuf">0 Ft</div>
+    </div>
+  </div>
+
+  <table class="ledger-table">
+    <thead>
+      <tr>
+        <th>Dátum</th>
+        <th>USD</th>
+        <th>Árfolyam</th>
+        <th>HUF</th>
+        <th>Állapot</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody id="entriesBody">
+    </tbody>
+  </table>
+  <div style="font-family:'Courier New',monospace; font-size:11px; color:var(--ink-soft); margin-bottom: 10px;">
+    a "Megkapva" pecsétre kattintva az adott napi árfolyamon számolja újra a forintos összeget
+  </div>
+
+  <div class="section-title">Havi bontás</div>
+  <div class="monthly" id="monthlyBox"></div>
+
+  <div class="section-title">Új tétel</div>
+  <div class="add-form">
+    <div class="field">
+      <label for="dateInput">Dátum</label>
+      <input type="date" id="dateInput">
+    </div>
+    <div class="field">
+      <label for="usdInput">USD összeg</label>
+      <input type="number" id="usdInput" step="0.01" min="0" placeholder="0.00">
+    </div>
+    <div class="field preview">
+      <label>Aktuális árfolyamon</label>
+      <div id="hufPreview">≈ 0 Ft</div>
+    </div>
+    <button class="add-btn" id="addBtn">Hozzáadás</button>
+  </div>
+
+  <div class="data-toolbar">
+    <button class="ghost-btn" id="exportBtn">Exportálás (JSON)</button>
+    <button class="ghost-btn" id="importBtn">Importálás (JSON)</button>
+    <input type="file" id="importFile" accept="application/json" style="display:none;">
+  </div>
+
+  <footer>minden bejegyzés a felvétel napi árfolyamát rögzíti; a "megkapva" jelölés az akkori árfolyamon frissíti a forintos összeget</footer>
+
+</div>
+
+<script>
+let entries = [];
+let currentRate = null;
+let editingId = null;
+
+const el = id => document.getElementById(id);
+const HU_MONTHS = ['jan.','febr.','márc.','ápr.','máj.','jún.','júl.','aug.','szept.','okt.','nov.','dec.'];
+
+function fmtUsd(n){
+  return '$ ' + n.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
+}
+function fmtHuf(n){
+  return Math.round(n).toLocaleString('hu-HU') + ' Ft';
+}
+function activeRate(entry){
+  return entry.received ? (entry.receivedRate ?? entry.rate) : entry.rate;
+}
+function entryHuf(entry){
+  return entry.usd * activeRate(entry);
+}
+function formatDate(iso){
+  const [y,m,d] = iso.split('-');
+  return `${y}. ${m}. ${d}.`;
+}
+
+/* ---------- storage & cloud sync ----------
+   Sorrend: 1) felhős szinkron (kvdb.io, ha van szinkron kód),
+            2) Claude beépített tárolója (ha itt fut, munkamenetben),
+            3) böngésző saját tárolója (helyi fájlként megnyitva).
+   A felhős szinkron kódja a böngésző localStorage-ában van elmentve,
+   és ugyanazt a kódot kell beilleszteni a másik eszközön ahhoz,
+   hogy ugyanahhoz az adathoz csatlakozzon. */
+const LOCAL_KEY = 'lilt-naplo-entries';
+const SYNC_CODE_KEY = 'lilt-sync-code';
+const CLOUD_DATA_KEY = 'lilt-entries';
+let syncCode = null;
+let pollTimer = null;
+
+function hasArtifactStorage(){
+  return typeof window.storage !== 'undefined'
+    && window.storage
+    && typeof window.storage.get === 'function';
+}
+
+async function kvGet(bucket, key){
+  try{
+    const res = await fetch(`https://kvdb.io/${bucket}/${key}`);
+    if(res.status === 404) return null;
+    if(!res.ok) return undefined;
+    return await res.text();
+  }catch(e){ return undefined; } // undefined = nincs hálózat/hiba, null = üres kulcs
+}
+async function kvSet(bucket, key, value){
+  try{
+    const res = await fetch(`https://kvdb.io/${bucket}/${key}`, { method: 'POST', body: value });
+    return res.ok;
+  }catch(e){ return false; }
+}
+async function createBucket(){
+  try{
+    const res = await fetch('https://kvdb.io/', { method: 'POST' });
+    if(!res.ok) return null;
+    const id = (await res.text()).trim();
+    return id || null;
+  }catch(e){ return null; }
+}
+
+function setSyncStatus(state){
+  const box = el('syncStatus');
+  box.classList.remove('ok','error');
+  if(state === 'ok'){
+    box.classList.add('ok');
+    box.textContent = '☁️ szinkronizálva · ' + new Date().toLocaleTimeString('hu-HU');
+  }else if(state === 'error'){
+    box.classList.add('error');
+    box.textContent = '⚠️ nincs kapcsolat a felhővel — csak helyi mentés';
+  }else if(state === 'creating'){
+    box.textContent = '☁️ szinkron beállítása…';
+  }else{
+    box.textContent = '☁️ szinkron ellenőrzése…';
+  }
+}
+function updateSyncCodeDisplay(){
+  el('syncCodeDisplay').textContent = syncCode || 'nincs (offline)';
+}
+
+async function initSync(){
+  syncCode = localStorage.getItem(SYNC_CODE_KEY);
+  if(!syncCode){
+    setSyncStatus('creating');
+    syncCode = await createBucket();
+    if(syncCode) localStorage.setItem(SYNC_CODE_KEY, syncCode);
+  }
+  updateSyncCodeDisplay();
+}
+
+function cacheLocal(){
+  try{ localStorage.setItem(LOCAL_KEY, JSON.stringify(entries)); }catch(e){}
+}
+function loadLocalFallback(){
+  try{
+    const raw = localStorage.getItem(LOCAL_KEY);
+    entries = raw ? JSON.parse(raw) : [];
+  }catch(e){ entries = []; }
+}
+
+async function loadEntries(){
+  await initSync();
+  if(syncCode){
+    const remote = await kvGet(syncCode, CLOUD_DATA_KEY);
+    if(remote !== undefined){
+      try{ entries = remote ? JSON.parse(remote) : []; }catch(e){ entries = []; }
+      cacheLocal();
+      setSyncStatus('ok');
+      render();
+      startPolling();
+      return;
+    }
+  }
+  setSyncStatus('error');
+  if(hasArtifactStorage()){
+    try{
+      const res = await window.storage.get(CLOUD_DATA_KEY);
+      entries = res && res.value ? JSON.parse(res.value) : [];
+      render();
+      startPolling();
+      return;
+    }catch(e){ /* nincs mentve, próbáljuk a helyit */ }
+  }
+  loadLocalFallback();
+  render();
+  startPolling();
+}
+
+async function saveEntries(){
+  cacheLocal();
+  if(hasArtifactStorage()){
+    try{ await window.storage.set(CLOUD_DATA_KEY, JSON.stringify(entries)); }catch(e){}
+  }
+  if(syncCode){
+    const ok = await kvSet(syncCode, CLOUD_DATA_KEY, JSON.stringify(entries));
+    setSyncStatus(ok ? 'ok' : 'error');
+  }
+}
+
+function startPolling(){
+  if(pollTimer) return;
+  pollTimer = setInterval(async () => {
+    if(!syncCode || editingId !== null || document.hidden) return;
+    const remote = await kvGet(syncCode, CLOUD_DATA_KEY);
+    if(remote === undefined){ setSyncStatus('error'); return; }
+    if(remote !== null){
+      const parsed = JSON.parse(remote);
+      if(JSON.stringify(parsed) !== JSON.stringify(entries)){
+        entries = parsed;
+        cacheLocal();
+        render();
+      }
+    }
+    setSyncStatus('ok');
+  }, 20000);
+}
+
+/* ---------- sync UI handlers ---------- */
+el('copyCodeBtn').addEventListener('click', async () => {
+  if(!syncCode) return;
+  try{
+    await navigator.clipboard.writeText(syncCode);
+    el('copyCodeBtn').textContent = 'Másolva!';
+    setTimeout(() => { el('copyCodeBtn').textContent = 'Kód másolása'; }, 1500);
+  }catch(e){ prompt('Másold ki a kódot:', syncCode); }
+});
+el('joinCodeBtn').addEventListener('click', () => el('syncJoinBox').classList.add('show'));
+el('cancelJoinBtn').addEventListener('click', () => el('syncJoinBox').classList.remove('show'));
+el('confirmJoinBtn').addEventListener('click', async () => {
+  const code = el('joinCodeInput').value.trim();
+  if(!code) return;
+  syncCode = code;
+  localStorage.setItem(SYNC_CODE_KEY, syncCode);
+  updateSyncCodeDisplay();
+  el('syncJoinBox').classList.remove('show');
+  el('joinCodeInput').value = '';
+  setSyncStatus('checking');
+  const remote = await kvGet(syncCode, CLOUD_DATA_KEY);
+  if(remote !== undefined){
+    entries = remote ? JSON.parse(remote) : [];
+    cacheLocal();
+    setSyncStatus('ok');
+    render();
+  }else{
+    setSyncStatus('error');
+  }
+});
+
+/* ---------- exchange rate ---------- */
+async function getLiveRate(updateUI){
+  try{
+    const res = await fetch('https://open.er-api.com/v6/latest/USD');
+    const data = await res.json();
+    if(data && data.rates && data.rates.HUF){
+      const r = data.rates.HUF;
+      if(updateUI){
+        currentRate = r;
+        el('rateValue').textContent = r.toFixed(2);
+        el('rateMeta').textContent = 'frissítve ' + new Date().toLocaleTimeString('hu-HU');
+        el('manualRateBox').classList.remove('show');
+      }
+      return r;
+    }
+  }catch(e){ /* fall through */ }
+  return currentRate;
+}
+
+async function fetchRate(){
+  el('refreshBtn').disabled = true;
+  el('rateMeta').textContent = 'árfolyam betöltése…';
+  const r = await getLiveRate(true);
+  if(!r){
+    el('rateMeta').textContent = 'nem sikerült lekérni — add meg kézzel';
+    el('manualRateBox').classList.add('show');
+  }
+  el('refreshBtn').disabled = false;
+  updatePreview();
+}
+
+el('manualRateInput').addEventListener('input', () => {
+  const v = parseFloat(el('manualRateInput').value);
+  if(!isNaN(v) && v > 0){
+    currentRate = v;
+    el('rateValue').textContent = v.toFixed(2);
+    el('rateMeta').textContent = 'kézi árfolyam';
+    updatePreview();
+  }
+});
+
+function updatePreview(){
+  const usd = parseFloat(el('usdInput').value) || 0;
+  el('hufPreview').textContent = currentRate ? '≈ ' + fmtHuf(usd * currentRate) : '≈ – Ft';
+}
+el('usdInput').addEventListener('input', updatePreview);
+el('refreshBtn').addEventListener('click', fetchRate);
+
+/* ---------- add entry ---------- */
+el('addBtn').addEventListener('click', async () => {
+  const date = el('dateInput').value;
+  const usd = parseFloat(el('usdInput').value);
+  if(!date){ alert('Add meg a dátumot.'); return; }
+  if(!usd || usd <= 0){ alert('Add meg az USD összeget.'); return; }
+  if(!currentRate){ alert('Nincs érvényes árfolyam. Add meg kézzel a jobb felső sarokban.'); return; }
+
+  entries.push({
+    id: Date.now().toString(36) + Math.random().toString(36).slice(2,7),
+    date,
+    usd,
+    rate: currentRate,
+    receivedRate: null,
+    received: false
+  });
+  entries.sort((a,b) => a.date.localeCompare(b.date));
+  await saveEntries();
+  el('usdInput').value = '';
+  updatePreview();
+  render();
+});
+
+/* ---------- toggle received (refreshes rate at the moment of receipt) ---------- */
+async function toggleReceived(id){
+  const entry = entries.find(e => e.id === id);
+  if(!entry) return;
+
+  if(!entry.received){
+    const stampEl = document.querySelector(`.stamp[data-id="${id}"]`);
+    if(stampEl){ stampEl.classList.add('loading'); stampEl.textContent = 'FRISSÍTÉS…'; }
+    const r = await getLiveRate(true);
+    if(!r){
+      alert('Nem sikerült lekérni a mai árfolyamot. Add meg kézzel a jobb felső sarokban, majd próbáld újra.');
+      render();
+      return;
+    }
+    entry.receivedRate = r;
+    entry.received = true;
+  }else{
+    entry.received = false;
+  }
+  await saveEntries();
+  render();
+}
+
+/* ---------- delete ---------- */
+async function deleteEntry(id){
+  entries = entries.filter(e => e.id !== id);
+  await saveEntries();
+  render();
+}
+
+/* ---------- edit ---------- */
+function startEdit(id){ editingId = id; render(); }
+function cancelEdit(){ editingId = null; render(); }
+
+async function saveEdit(id){
+  const entry = entries.find(e => e.id === id);
+  if(!entry) return;
+  const dateVal = document.querySelector('.edit-date').value;
+  const usdVal = parseFloat(document.querySelector('.edit-usd').value);
+  const rateVal = parseFloat(document.querySelector('.edit-rate').value);
+  if(!dateVal || !usdVal || usdVal <= 0 || !rateVal || rateVal <= 0){
+    alert('Ellenőrizd a megadott értékeket.');
+    return;
+  }
+  entry.date = dateVal;
+  entry.usd = usdVal;
+  if(entry.received){ entry.receivedRate = rateVal; } else { entry.rate = rateVal; }
+  entries.sort((a,b) => a.date.localeCompare(b.date));
+  editingId = null;
+  await saveEntries();
+  render();
+}
+
+/* ---------- export / import ---------- */
+el('exportBtn').addEventListener('click', () => {
+  const blob = new Blob([JSON.stringify(entries, null, 2)], {type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `lilt-naplo-${new Date().toISOString().slice(0,10)}.json`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+});
+
+el('importBtn').addEventListener('click', () => el('importFile').click());
+el('importFile').addEventListener('change', (e) => {
+  const file = e.target.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = async (ev) => {
+    try{
+      const data = JSON.parse(ev.target.result);
+      if(!Array.isArray(data)) throw new Error('bad format');
+      let added = 0, skipped = 0;
+      data.forEach(item => {
+        const valid = item && item.date && typeof item.usd === 'number' && typeof item.rate === 'number';
+        if(valid){
+          const id = item.id || (Date.now().toString(36) + Math.random().toString(36).slice(2,7));
+          if(!entries.some(x => x.id === id)){
+            entries.push({
+              id,
+              date: item.date,
+              usd: item.usd,
+              rate: item.rate,
+              receivedRate: typeof item.receivedRate === 'number' ? item.receivedRate : null,
+              received: !!item.received
+            });
+            added++;
+          }else{ skipped++; }
+        }else{ skipped++; }
+      });
+      entries.sort((a,b) => a.date.localeCompare(b.date));
+      await saveEntries();
+      render();
+      alert(`Import kész: ${added} tétel hozzáadva${skipped ? ', ' + skipped + ' kihagyva' : ''}.`);
+    }catch(err){
+      alert('Nem sikerült beolvasni a fájlt. Ellenőrizd, hogy érvényes export-JSON-e.');
+    }
+    el('importFile').value = '';
+  };
+  reader.readAsText(file);
+});
+
+/* ---------- render ---------- */
+function render(){
+  renderTable();
+  renderStats();
+  renderMonthly();
+}
+
+function renderTable(){
+  const tbody = el('entriesBody');
+  tbody.innerHTML = '';
+
+  if(entries.length === 0){
+    tbody.innerHTML = '<tr class="empty-row"><td colspan="6">Még nincs rögzített fizetés — vedd fel az elsőt lent.</td></tr>';
+    return;
+  }
+
+  entries.forEach(entry => {
+    const tr = document.createElement('tr');
+
+    if(entry.id === editingId){
+      tr.innerHTML = `
+        <td><input type="date" class="edit-input edit-date" value="${entry.date}"></td>
+        <td><input type="number" step="0.01" class="edit-input edit-usd" value="${entry.usd}"></td>
+        <td><input type="number" step="0.01" class="edit-input edit-rate" value="${activeRate(entry)}"></td>
+        <td class="num">${fmtHuf(entryHuf(entry))}</td>
+        <td><span class="stamp ${entry.received ? 'received' : 'pending'}">${entry.received ? 'MEGÉRKEZETT' : 'FÜGGŐBEN'}</span></td>
+        <td class="actions">
+          <button class="icon-btn save-btn" title="Mentés">✓</button>
+          <button class="icon-btn cancel-btn" title="Mégse">✕</button>
+        </td>
+      `;
+      tr.querySelector('.save-btn').addEventListener('click', () => saveEdit(entry.id));
+      tr.querySelector('.cancel-btn').addEventListener('click', cancelEdit);
+    }else{
+      tr.innerHTML = `
+        <td>${formatDate(entry.date)}</td>
+        <td class="num">${fmtUsd(entry.usd)}</td>
+        <td class="num">${activeRate(entry).toFixed(2)}</td>
+        <td class="num">${fmtHuf(entryHuf(entry))}</td>
+        <td><span class="stamp ${entry.received ? 'received' : 'pending'}" data-id="${entry.id}">${entry.received ? 'MEGÉRKEZETT' : 'FÜGGŐBEN'}</span></td>
+        <td class="actions">
+          <button class="icon-btn edit-btn" title="Szerkesztés">✎</button>
+          <button class="icon-btn del-btn" title="Törlés">✕</button>
+        </td>
+      `;
+      tr.querySelector('.stamp').addEventListener('click', () => toggleReceived(entry.id));
+      tr.querySelector('.edit-btn').addEventListener('click', () => startEdit(entry.id));
+      tr.querySelector('.del-btn').addEventListener('click', () => {
+        if(confirm('Törlöd ezt a tételt?')) deleteEntry(entry.id);
+      });
+    }
+
+    tbody.appendChild(tr);
+  });
+}
+
+function renderStats(){
+  const received = entries.filter(e => e.received);
+  const pending = entries.filter(e => !e.received);
+  const sumUsd = list => list.reduce((acc, e) => acc + e.usd, 0);
+  const sumHuf = list => list.reduce((acc, e) => acc + entryHuf(e), 0);
+
+  el('statReceivedUsd').textContent = fmtUsd(sumUsd(received));
+  el('statReceivedHuf').textContent = fmtHuf(sumHuf(received));
+  el('statPendingUsd').textContent = fmtUsd(sumUsd(pending));
+  el('statPendingHuf').textContent = fmtHuf(sumHuf(pending));
+  el('statTotalUsd').textContent = fmtUsd(sumUsd(entries));
+  el('statTotalHuf').textContent = fmtHuf(sumHuf(entries));
+}
+
+function renderMonthly(){
+  const box = el('monthlyBox');
+  box.innerHTML = '';
+
+  if(entries.length === 0){
+    box.innerHTML = '<div style="font-family:\'Courier New\',monospace; font-size:12px; color:var(--ink-soft); font-style:italic;">nincs még adat</div>';
+    return;
+  }
+
+  const groups = {};
+  entries.forEach(e => {
+    const key = e.date.slice(0,7);
+    if(!groups[key]) groups[key] = { received: 0, pending: 0, receivedHuf: 0, pendingHuf: 0 };
+    if(e.received){ groups[key].received += e.usd; groups[key].receivedHuf += entryHuf(e); }
+    else{ groups[key].pending += e.usd; groups[key].pendingHuf += entryHuf(e); }
+  });
+
+  const keys = Object.keys(groups).sort().reverse();
+  const maxTotal = Math.max(...keys.map(k => groups[k].received + groups[k].pending), 0.01);
+
+  keys.forEach(key => {
+    const g = groups[key];
+    const total = g.received + g.pending;
+    const [y, m] = key.split('-');
+    const label = `${HU_MONTHS[parseInt(m,10)-1]} ${y}`;
+    const receivedPct = (g.received / maxTotal) * 100;
+    const pendingPct = (g.pending / maxTotal) * 100;
+
+    const row = document.createElement('div');
+    row.className = 'month-row';
+    row.innerHTML = `
+      <div class="month-label">${label}</div>
+      <div class="month-bar">
+        <div class="bar-received" style="width:${receivedPct}%"></div>
+        <div class="bar-pending" style="width:${pendingPct}%"></div>
+      </div>
+      <div class="month-figures"><b>${fmtUsd(total)}</b> · ${fmtHuf(g.receivedHuf + g.pendingHuf)}</div>
+    `;
+    box.appendChild(row);
+  });
+}
+
+/* ---------- init ---------- */
+el('dateInput').valueAsDate = new Date();
+fetchRate();
+loadEntries();
+</script>
+</body>
+</html>
